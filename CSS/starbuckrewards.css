@@ -1,0 +1,673 @@
+@import url('https://fonts.googleapis.com/css2?family=Jomolhari&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+p {
+    line-height: 1.5em;
+}
+
+/* header */
+.green-bg {
+    background-color: #006341;
+    height: 9px;
+}
+
+/* เป็นส่วน nav bar */
+.containner-slidebar {
+    background-color: white;
+    margin: 0;
+    display: flex;
+}
+
+
+.containner-slidebar .link {
+    margin-top: 3.7em;
+    margin-bottom: 1.2em;
+    color: rgba(0, 0, 0, 0.7);
+    font-size: 0.8em;
+    position: relative;
+    right: 11%;
+
+}
+
+.containner-slidebar .link span {
+    font-size: 0.9em;
+    position: relative;
+    left: 35%;
+    bottom: 130%;
+}
+
+.containner-slidebar .link a {
+    margin-right: 20px;
+    letter-spacing: 0.1em;
+}
+
+.containner-slidebar .link a:hover {
+    border-bottom: 3.5px solid green;
+    color: green;
+}
+
+#logo {
+    margin: 10px 0 10px 100px;
+
+}
+
+#logo img {
+    width: 23%;
+}
+
+#location img {
+    width: 1.2%;
+    margin-right: 7px;
+}
+
+#thai-slidebar img {
+    margin-right: 8px;
+}
+
+#line {
+    margin: 0 10px;
+}
+
+/* เป็นเนื้อหาหลักที่อยู่ตรงกลาง ระหว่าง nav กับ footer */
+.join-now {
+    background-color: #33433d;
+    color: white;
+    overflow: auto;
+}
+
+.join-now p {
+    font-size: 0.7em;
+    float: left;
+    margin: 15px 0 15px 90px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+.join-now button {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: white;
+    background-color: #33433d;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 5px 13px;
+    position: relative;
+    left: 75%;
+    margin-top: 8px;
+}
+
+.join-now button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+
+}
+
+/* เป็น content ที่ใช้ position sticky ที่ลอยอยู่ทางด้านซ้าย */
+.login {
+    background-image: url(../img/promote3.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 40%;
+    height: 3900px;
+    float: left;
+}
+
+.login h2 {
+    position: relative;
+    top: 50.5%;
+    left: 19%;
+    color: white;
+    font-size: 1.7em;
+}
+
+.login button {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: white;
+    background-color: rgba(0, 0, 0, .01);
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 5px 13px;
+    position: relative;
+    left: 75%;
+    margin-top: 0;
+    margin-right: 10px;
+}
+
+.login button:hover {
+    background-color: #33433d;
+    cursor: pointer;
+}
+
+.ps-login {
+    position: sticky;
+    top: 0.1%;
+}
+
+.content-login {
+    position: relative;
+    top: 10%;
+    height: 5%;
+    padding-bottom: 8em;
+    background: linear-gradient(180deg, transparent 0, rgba(0, 0, 0, .01) 8.1%, rgba(0, 0, 0, .039) 15.5%, rgba(0, 0, 0, .083) 22.5%, rgba(0, 0, 0, .14) 29%, rgba(0, 0, 0, .207) 35.3%, rgba(0, 0, 0, .282) 41.2%, rgba(0, 0, 0, .36) 47.1%, rgba(0, 0, 0, .44) 52.9%, rgba(0, 0, 0, .518) 58.8%, rgba(0, 0, 0, .593) 64.7%, rgba(0, 0, 0, .66) 71%, rgba(0, 0, 0, .717) 77.5%, rgba(0, 0, 0, .761) 84.5%, rgba(0, 0, 0, .79) 91.9%, rgba(0, 0, 0, .8))
+}
+
+.content-login div {
+    position: relative;
+    top: 50%;
+    right: 57%;
+
+}
+
+/* เป็น content ที่อยู่ทางด้านขวาทั้งหมด */
+.main-content {
+    padding-top: 80px;
+}
+
+.main-content p {
+    font-size: 0.8em;
+}
+
+/* content ส่วนที่ 1 */
+.content-everyone {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.content-everyone p+p {
+    width: 65%;
+}
+
+.content-everyone #say-hello {
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.content-everyone h2 {
+    font-size: 1.8em;
+    margin-bottom: 0;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+
+h2,
+h4,
+h3,
+.green-level span {
+    font-family: 'Jomolhari', serif;
+}
+
+h2 {
+    margin-top: 0;
+    font-weight: 400;
+}
+
+h4 {
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+/* content ส่วนที่ 2 */
+.star-phone {
+    color: rgba(0, 0, 0, 0.7);
+
+}
+
+.star-phone .row1 p {
+    width: 75%;
+}
+
+.star-phone div {
+    display: flex;
+}
+
+.star-phone div div {
+    flex-direction: column;
+    margin-left: 30px;
+}
+
+.star-phone div div p {
+    margin: 10px 0 0 0;
+}
+
+.star-phone img {
+    margin-top: 15px;
+    width: 8%;
+    height: 20%;
+}
+
+.row1,
+.row2,
+.row3,
+.row4 {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    margin-right: 50px;
+    padding-bottom: 12px;
+}
+
+.row4 {
+    border: none;
+    margin-bottom: 25px;
+}
+
+.row2 img,
+.row3 img,
+.row4 img {
+    margin-top: 30px;
+}
+
+/* content ส่วนที่ 3 */
+.green-level {
+    margin-top: 30px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.green-level div {
+    display: flex;
+}
+
+.green-level div div {
+    flex-direction: column;
+    margin: 20px 0 0 50px;
+    padding-bottom: 30px;
+
+}
+
+.green-level div div p {
+    margin: 8px 0 0 0;
+    width: 85%;
+}
+
+.green-level h3 {
+    color: #006341;
+    font-weight: 400;
+    display: inline;
+    font-size: 1.4em;
+    margin-left: 10px;
+}
+
+.green-level span {
+    font-size: 0.9em;
+    margin-left: 40px;
+}
+
+.double-star {
+    margin-top: 20px;
+    padding-left: 30px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.double-star img {
+    width: 25%;
+    height: 20%;
+}
+
+/* content ส่วนที่ 4 */
+.gold-level {
+    margin-top: 30px;
+
+}
+
+.gold-level img {
+    width: 65%;
+}
+
+.gold-level div {
+    display: flex;
+}
+
+.gold-level span {
+    font-size: 0.9em;
+    margin-left: 40px;
+}
+
+.gold-level h3 {
+    color: goldenrod;
+    font-weight: 400;
+    display: inline;
+    font-size: 1.4em;
+    margin-left: 10px;
+}
+
+#goldstar {
+    width: 1.5%;
+}
+
+.get-favorite {
+    margin-top: 20px;
+    padding-left: 70px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.get-favorite div {
+    flex-direction: column;
+}
+
+.get-favorite div+div {
+    margin-top: 20px;
+    margin-left: 85px;
+}
+
+.get-favorite div+div p {
+    margin-top: 5px;
+}
+
+#cup p {
+    position: relative;
+    left: 20%;
+}
+
+#cup img {
+    width: 90%;
+}
+
+#gif p {
+    position: relative;
+    left: 5%;
+}
+
+#digital p {
+    position: relative;
+    left: 13%;
+}
+
+.std {
+    margin-top: 20px;
+    padding-left: 50px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.std div {
+    flex-direction: column;
+}
+
+/* content ส่วนที่ 5 */
+.getting {
+    margin-top: 40px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.getting h2 {
+    margin-bottom: 10px;
+}
+
+/* content ส่วนที่ 6 */
+.select-option {
+    display: flex;
+    margin-top: 30px;
+    position: relative;
+    left: 3%;
+}
+
+.select-option div {
+    display: flex;
+    flex-direction: column;
+}
+
+.select-option img {
+    width: 55%;
+
+}
+
+.select-option p {
+    font-size: 1.1em;
+    position: relative;
+    left: 13%;
+}
+
+#account span {
+    margin-left: 7px;
+}
+
+#money span {
+    margin-left: 17px;
+}
+
+#star span {
+    margin-left: 3px;
+}
+
+#money {
+    position: relative;
+    right: 13%;
+}
+
+#star {
+    position: relative;
+    right: 27%;
+}
+
+/* content ส่วนที่ 7 */
+.create-account {
+    background-color: #f7f7f7;
+}
+
+.create-account div {
+    display: flex;
+}
+
+.create-account img {
+    width: 45%;
+    position: relative;
+    right: 5%;
+}
+
+.content-account {
+    padding-top: 30px;
+    padding-left: 70px;
+    padding-bottom: 25px;
+    color: rgba(0, 0, 0, 0.7);
+
+}
+
+.content-account div {
+    flex-direction: column;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.content-account div div {
+    flex-direction: row;
+}
+
+.content-account h2 {
+    margin-bottom: 7px;
+    font-size: 1.4em;
+}
+
+.content-account p {
+    margin-top: 0;
+    width: 80%;
+}
+
+.button-account {
+    margin: 0 !important;
+
+}
+
+.button-account button {
+    font-size: 0.8em;
+    font-weight: 600;
+    background-color: #008248;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 18px;
+    border: #008248;
+    margin-right: 20px;
+
+}
+
+.button-account button:hover {
+    cursor: pointer;
+    background-color: rgba(0, 130, 72, 0.9);
+}
+
+/* เป็น clas ของ bg*/
+.order {
+    background-image: url(../img/img9.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 60%;
+    height: 390px;
+    position: relative;
+    left: 40%;
+}
+
+.grab {
+    background-image: url(../img/grab.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: auto;
+    height: 300px;
+    position: relative;
+    left: 40%;
+}
+
+/* content ส่วนที่ 8 */
+.question {
+    background-color: #f7f7f7;
+    margin-top: 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.question h5 {
+    letter-spacing: 0.2em;
+    margin-bottom: 0;
+}
+
+.question p {
+    padding-bottom: 30px;
+    width: 76%;
+}
+
+.question h5~p {
+    width: 74%;
+}
+
+.question span {
+    color: green;
+    text-decoration: underline;
+}
+
+.question span:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.question div {
+    padding-top: 50px;
+    padding-left: 41em;
+}
+
+.question div+div {
+    background-color: #edebe9;
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+.content-everyone,
+.green-level,
+.gold-level,
+.getting {
+    padding-left: 41em;
+}
+
+/* footer */
+/* เป็นเนื้อหาส่วนบนสุดของ footer */
+.containner-footer {
+    background-color: #3d3935;
+    color: white;
+    font-size: 0.85em;
+}
+
+.content-footer {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 15px;
+    padding-right: 70px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+}
+
+#main1 {
+    position: relative;
+    right: 11%;
+}
+
+#main2 {
+    position: relative;
+    right: 6%;
+}
+
+.containner-footer span {
+    color: white;
+    font-weight: 600;
+}
+
+.content-footer ul li {
+    list-style: none;
+    line-height: 2.3em;
+}
+/* เป็น class ที่ใช้หมุน element ให้อยู่ในแนวตั้ง 90 องศา */
+.rotate {
+    transform: rotate(-90deg);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    font-size: 0.9em;
+    margin-bottom: 65px;
+}
+/* เป็นเนื้อหาส่วนล่างสุดของ footer */
+.under {
+    background-color: #2d2926;
+    padding-top: 10px;
+    padding-bottom: 70px;
+}
+
+.content-under {
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.85em;
+    color: rgba(255, 255, 255, 0.6);
+    padding-left: 30px;
+}
+
+.content-under #left {
+    position: relative;
+    left: 3%;
+}
+
+.content-under #right span {
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 400;
+    font-size: 1.1em;
+}
+
+.content-under #right p {
+    width: 65%;
+    position: relative;
+    left: 13%;
+}
+
+/* เป็นเนื้อหาเปลี่ยนเป็นภาษาอังกฤษ หรือภาษาไทย */
+.content-under .language {
+    margin-left: 3em;
+}
+
+.content-under .language span {
+    margin-left: 10px;
+}
+
+.content-under .language p {
+    color: white;
+}

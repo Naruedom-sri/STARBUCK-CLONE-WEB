@@ -1,0 +1,405 @@
+/* เป็นส่วน nav bar */
+.link {
+    margin-top: 0 !important;
+    font-size: 0.7em !important;
+    width: 100%;
+    line-height: 1.6em;
+    padding-top: 0.3em;
+    position: relative;
+    left: 0.1%;
+}
+
+.link span {
+    display: none;
+}
+
+.link a {
+    margin-right: 0 !important;
+    margin-left: 2.5em;
+    display: block;
+    width: fit-content;
+}
+
+#link3 {
+    display: block;
+}
+
+#logo {
+    margin: 0;
+}
+
+#logo img {
+    width: 35%;
+    margin: 10px 0 5px 20px;
+}
+
+
+.promote {
+    height: 100%;
+}
+
+/* เป็นเนื้อหาหลักที่อยู่ตรงกลาง ระหว่าง nav กับ footer */
+.containner-coffee {
+    margin-bottom: 2.5em;
+}
+
+.promote .content-promote {
+    margin: 0;
+    padding: 2em 0;
+    width: 100%;
+    font-size: 0.6em;
+}
+
+.promote .content-promote h1 {
+    font-size: 1.5em;
+    margin-top: 0;
+    padding-left: 2em;
+}
+
+.promote .content-promote p {
+    width: 80%;
+    padding: 0 3.3em;
+
+}
+
+.promote .content-promote button {
+    padding: 0.5em 1.2em;
+    margin-left: 3.4em;
+}
+
+/* เป็นส่วน input ข้อมูล */
+.search {
+    margin: 1em 0.8em 0.2em 0.8em;
+    padding: 0;
+    flex-direction: column-reverse;
+    border-bottom: none;
+}
+
+.search p {
+    margin: 1em 0;
+    width: 100%;
+}
+
+.search img {
+    width: 11.7%;
+    top: 0.9em;
+    right: 0.3em;
+
+}
+
+.content-search {
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    padding-bottom: 1em;
+}
+
+.content-search input {
+    width: 84%;
+    height: 2.5em;
+    font-weight: 600;
+}
+
+/* เป็นส่วนของ box ที่ option menu ต่างๆ */
+.option {
+    margin: 0 0.7em 2em 0.7em;
+    width: 90%;
+    font-size: 1.3em;
+    height: 100%;
+}
+
+.option .ps-box {
+    position: static;
+}
+
+.option p {
+    font-size: 0.7em;
+}
+
+.box .link {
+    padding: 0;
+    margin-top: 1em !important;
+}
+
+.box .link a {
+    padding: 0.5em 0;
+    margin: 0 1.2em !important;
+    width: 85%;
+}
+
+
+/* เป็นส่วนของ menu ทั้งหมดที่แสดงใน page นี้ */
+.instuction {
+    clear: left;
+    margin: 0;
+}
+
+.menu {
+    margin: 0;
+    padding-left: 1em;
+    padding-right: 0.1em;
+    
+}
+
+.menu button {
+    margin: 3em 0 2em 0;
+}
+
+.menu h3 {
+    margin-bottom: 0.5em;
+    width: fit-content;
+}
+
+.menu p {
+    margin: 0.5em 0;
+    position: static !important;
+    font-size: 1.2em;
+    width: 100%;
+}
+
+.menu img {
+    width: 90%;
+}
+
+.menu .row5 img {
+    width: 10.5em;
+}
+
+#menu13 {
+    margin-right: 3.5em;
+}
+
+#button-menu20 {
+    margin-bottom: 0;
+    left: 65%;
+}
+
+#menu1,
+#menu2,
+#menu4,
+#menu5,
+#menu7,
+#menu8,
+#menu10,
+#menu11,
+#menu13,
+#menu14,
+#menu15,
+#menu16,
+#menu18,
+#menu19 {
+    display: flex;
+    flex-direction: column;
+    position: static;
+}
+
+#menu3,
+#menu6,
+#menu6,
+#menu9,
+#menu12,
+#menu17,
+#menu20 {
+    display: none;
+}
+
+#menu7 p+p,
+#menu8 p+p {
+    margin: 0.7em 0;
+}
+
+/* เป็นส่วนเนื้อหาบนสุดของ footer */
+.containner-footer ul {
+    padding: 0;
+    margin: 0;
+}
+
+.containner-footer ul li {
+    font-size: 0.8em;
+    line-height: 2.5em;
+}
+
+.content-footer {
+    flex-direction: column;
+    margin-left: 1em;
+
+}
+
+#main1 {
+    padding-top: 1em !important;
+}
+
+#main1,
+#main2,
+#main3 {
+    margin: 0;
+    padding: 0.5em 0;
+}
+
+/* เป็นส่วนของการเปลี่ยนภาษาอังกฤษ และ ภาษาไทย */
+.language {
+    margin: 0 0 1.5em 0 !important;
+    padding: 0 !important;
+    justify-content: center;
+}
+
+/* เป็นส่วนของช่องทางการติดต่อ */
+.contract img {
+    width: 13% !important;
+    position: static !important;
+}
+
+.content-contract {
+    margin-left: 5em;
+}
+
+#facebook {
+    margin-left: 1em;
+}
+
+#app-store,
+#google-play {
+    width: 38% !important;
+    margin-top: 0;
+    margin-left: 0 !important;
+}
+
+/* เป็นส่วนเนื้อหาข้างล่างสุดของ footer */
+.under {
+    height: 10em;
+    width: auto !important;
+}
+
+.under p {
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 0.8em;
+}
+
+.content-under {
+    flex-direction: column-reverse;
+
+}
+
+#left {
+    margin-left: 2em;
+    margin-right: 0 !important;
+    width: 70%;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#left p {
+    font-size: 0.9em;
+}
+
+#right {
+    text-align: center;
+    position: static !important;
+    margin: 1.5em 0;
+}
+
+#right p {
+    width: 80%;
+    line-height: 2em;
+}
+
+#privacy,
+#sitemap {
+    margin-left: 1em !important;
+}
+
+#cookie {
+    display: none;
+}
+
+/* responsive กรณี moblie ขนาด M*/
+@media screen and (min-width:360px) and (max-width:400px) {
+    .containner-slidebar .link a {
+        margin-left: 6em;
+    }
+
+    .search {
+        margin-left: 1.2em;
+        margin-right: 1.2em;
+    }
+
+    .search img {
+        width: 10.5%;
+    }
+
+    .option {
+        margin-left: 0.9em;
+    }
+
+    .menu button {
+        margin-left: 2em;
+    }
+
+    #button-menu20 {
+        left: 62%;
+    }
+
+    .menu .row5 img {
+        width: 12.5em;
+    }
+
+    #menu13 {
+        margin-right: 4.5em;
+    }
+
+    #facebook {
+        margin-left: 1.2em;
+    }
+
+}
+@media screen and (min-width:400px) and (max-width:415px) {
+    .containner-slidebar .link a {
+        margin-left: 8em !important;
+    }
+    .menu .row5 img {
+        width: 13.5em;
+    }
+
+}
+/* responsive กรณี moblie ขนาด L*/
+@media screen and (min-width:415px) and (max-width:500px) {
+    .containner-slidebar .link a {
+        margin-left: 10em;
+    }
+
+    .search {
+        margin-left: 1.3em;
+        margin-right: 1.3em;
+    }
+
+    .search img {
+        width: 9%;
+    }
+
+    .option {
+        margin-left: 1em;
+    }
+
+    .menu button {
+        margin-left: 3em;
+    }
+    .menu .row4 #menu11 p{
+        width: 95%;
+    }
+
+    #button-menu20 {
+        left: 62%;
+    }
+
+    .menu .row5 img {
+        width: 14.5em;
+    }
+
+    #menu13 {
+        margin-right: 4.7em;
+    }
+
+    #facebook {
+        margin-left: 1.7em;
+    }
+}

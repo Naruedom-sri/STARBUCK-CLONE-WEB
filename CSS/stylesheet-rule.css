@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto Mono', monospace;
+
+}
+
+h1 {
+    font-size: 5em;
+    margin: 0;
+    padding-top: 0.3em;
+    text-align: center;
+    color: orange;
+}
+
+h2 {
+    color: rgb(185, 114, 251);
+    font-size: 1.5em;
+}
+
+p {
+    color: white;
+}
+
+span {
+    color: yellow;
+    font-weight: bold;
+}
+
+button {
+    font-size: 1.2em;
+    border-radius: 2em;
+    padding: 0.5em 1em;
+    margin-top: 0em;
+    background-color: green;
+    border: green;
+    color: white;
+}
+
+video {
+    border: 2px solid white;
+}
+
+button:hover {
+    background-color: rgba(0, 255, 0, 0.5);
+    cursor: pointer;
+}
+
+.containner-rules {
+    background: url(../img/bg-rules.webp);
+    background-size: cover;
+}
+
+.content-rules {
+    padding: 3em;
+}
+
+.transfrom,
+.cursor {
+    display: flex;
+}
+
+.transfrom {
+    border-bottom: 2px solid white;
+    padding-bottom: 2em;
+}
+
+.cursor {
+    padding-top: 2em;
+}
+
+.example{
+    color: darksalmon;
+    font-weight: 600;
+}
+.example ul li{
+    margin-bottom: 1.1em;
+}

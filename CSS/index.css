@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+
+}
+
+h2 {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-left: 80px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+/* header */
+header {
+    position: sticky;
+    top: 0;
+}
+
+/* เป็นส่วน nav bar */
+.containner-slidebar {
+    background-color: white;
+    margin: 0;
+    display: flex;
+
+}
+
+.containner-slidebar .link {
+    margin-top: 3.3em;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: 600;
+    font-size: 0.7em;
+    position: relative;
+    right: 11%;
+}
+
+.containner-slidebar .link span {
+    font-size: 1.1em;
+    position: relative;
+    left: 60%;
+    bottom: 30%;
+}
+
+.containner-slidebar .link a {
+    margin-right: 20px;
+}
+
+.containner-slidebar .link a:hover {
+    border-bottom: 3.5px solid green;
+    color: green;
+}
+
+#location img {
+    width: 1.5%;
+    margin-right: 7px;
+}
+
+#thai-slidebar img {
+    margin-right: 8px;
+}
+
+#line {
+    margin: 0 10px;
+}
+
+#logo {
+    margin: 10px 0 5px 75px;
+
+}
+
+#logo img {
+    width: 21%;
+}
+
+/* เป็นส่วนเนื้อหาของหน้า homepage*/
+.containner-homepage .img-homepage {
+    margin-left: 4.5em;
+    margin-bottom: 1.8em;
+}
+
+/* img 4 รูปที่อยู่ทางด้านขวา */
+.containner-homepage .img-right img {
+    width: 22%;
+    height: auto;
+    margin-left: 1.8em;
+    margin-bottom: 1.6em;
+}
+
+#promote {
+    width: 100%;
+}
+
+#img4 {
+    width: 46%;
+    height: auto;
+    float: left;
+}
+
+#img9 {
+    width: 94.2%;
+    height: auto;
+    border: thin #7bdcb5;
+}
+
+/* footer */
+footer {
+    background-color: rgba(238, 238, 238, 0.3);
+}
+
+/* เป็นส่วนเนื้อหาบนสุดของ footer */
+.containner-footer .content-footer {
+    border-top: 1px solid #ececec;
+    display: flex;
+}
+
+.containner-footer .content-footer div {
+    margin: 10px 160px 20px 30px;
+}
+
+.containner-footer .content-footer span {
+    color: rgb(0, 0, 0,);
+    font-weight: 600;
+}
+
+.containner-footer ul li {
+    list-style: none;
+    color: gray;
+    font-size: 0.9em;
+    font-weight: 500;
+    line-height: 2.1em;
+}
+
+.containner-footer ul li:hover {
+    cursor: pointer;
+    color: black;
+}
+
+#main1 {
+    margin-right: 170px;
+}
+
+#main3 {
+    margin-top: 20px;
+    margin-right: 70px;
+    margin-left: 0;
+}
+
+/* เป็นส่วนของการเปลี่ยนภาษาอังกฤษ และ ภาษาไทย */
+.containner-footer .language {
+    font-size: 0.8em;
+    font-weight: 500;
+    color: gray;
+    display: flex;
+    padding-top: 20px;
+
+}
+
+.containner-footer .language img {
+    padding-right: 10px;
+}
+
+#thai {
+    margin-left: 20px;
+}
+
+/* เป็นส่วนของช่องทางการติดต่อ */
+.containner-footer .contract {
+    border-top: 1px solid #ececec;
+
+}
+
+.containner-footer .contract img {
+    position: relative;
+    left: 65%;
+    width: 2.5%;
+    margin: 10px 4px 5px;
+}
+
+#app-store,
+#google-play {
+    width: 7.5%;
+}
+
+/* เป็นส่วนเนื้อหาข้างล่างสุดของ footer */
+.containner-footer .under {
+    background-color: #5b5b5b;
+    color: rgba(255, 255, 255, 0.3);
+    border-top: 1px solid #5b5b5b;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+.containner-footer .under span {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.containner-footer .under #right span {
+    font-size: 1.2em;
+}
+
+.containner-footer .under p {
+    position: relative;
+    left: 10%;
+    padding: 10px 0 15px 13px;
+}
+
+.containner-footer .under div {
+    display: flex;
+}
+
+.containner-footer .under div#left {
+    margin-right: auto;
+}
+
+.containner-footer .under #left p:hover {
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+}
+
+
+.containner-footer .under div#right {
+    position: relative;
+    right: 7%;
+}

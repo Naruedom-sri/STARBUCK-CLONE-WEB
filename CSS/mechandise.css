@@ -1,0 +1,388 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* เป็นส่วน nav bar */
+.containner-slidebar {
+    background-color: white;
+    margin: 0;
+    display: flex;
+
+}
+
+.containner-slidebar .link {
+    margin-top: 3.3em;
+    color: rgba(0, 0, 0, 0.7);
+    font-weight: 600;
+    font-size: 0.7em;
+    position: relative;
+    right: 11%;
+}
+
+.containner-slidebar .link span {
+    font-size: 1.1em;
+    position: relative;
+    left: 60%;
+    bottom: 30%;
+}
+
+.containner-slidebar .link a {
+    margin-right: 20px;
+}
+
+.containner-slidebar .link a:hover {
+    border-bottom: 3.5px solid green;
+    color: green;
+}
+
+#location img {
+    width: 1.5%;
+    margin-right: 7px;
+}
+
+#thai-slidebar img {
+    margin-right: 8px;
+}
+
+#line {
+    margin: 0 10px;
+}
+
+#logo {
+    margin: 10px 0 5px 75px;
+
+}
+
+#logo img {
+    width: 21%;
+}
+
+/* เป็นเนื้อหาหลักที่อยู่ตรงกลาง ระหว่าง nav กับ footer */
+.containner-coffee {
+    margin-bottom: 60px;
+}
+
+.promote img {
+    width: 100%;
+}
+
+/* เป็นส่วน input ข้อมูล */
+.search {
+    display: flex;
+    margin: 30px 80px 0;
+    padding-left: 15em;
+}
+
+.search img {
+    height: 70%;
+    position: relative;
+    top: 12.8%;
+    right: 0.5%;
+}
+
+.content-search {
+    width: 100%;
+}
+
+input {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 70%;
+    height: 65%;
+    position: relative;
+    bottom: 15%;
+}
+
+/* เป็นส่วนของ box ที่ option menu ต่างๆ ที่ลอยอยู่ทางด้านซ้าย */
+.option {
+    font-size: 0.9em;
+    width: 21%;
+    height: 3700px;
+    margin-left: 70px;
+    margin-right: 30px;
+    margin-top: 40px;
+    float: left;
+}
+
+.option p {
+    font-size: 0.9em;
+    margin-top: 30px;
+}
+
+.ps-box {
+    position: sticky;
+    top: 2%;
+}
+
+.box {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+
+}
+
+.box a {
+    color: rgba(0, 0, 0, 0.4);
+    display: block;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 10px 0;
+    margin: 0 30px 0 20px;
+}
+
+.box h3 {
+    width: fit-content;
+    margin: 1em 0.95em 0.5em;
+    font-size: 1.4em;
+
+}
+
+.box .link {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.box a:hover {
+    color: black;
+}
+
+#starbuck {
+    border: none;
+}
+
+.instuction {
+    margin-top: 2.5em;
+}
+
+.instuction button {
+    font-size: 0.85em;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(0, 0, 0, 0);
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 5px 13px;
+    width: fit-content;
+    grid-area: button;
+    margin-left: auto;
+    margin-top: 4em;
+}
+
+.instuction button:hover {
+    border: 2px solid gray;
+    color: white;
+    background-color: gray;
+    cursor: pointer;
+
+}
+
+.instuction img {
+    width: 95%;
+    border-radius: 10px;
+}
+
+.instuction h3 {
+    font-size: 1.4em;
+    grid-area: header;
+
+}
+
+.instuction h2 {
+    grid-area: header-second;
+
+}
+
+.instuction p {
+    font-weight: bold;
+    width: 60%;
+}
+
+.instuction p+p {
+    width: fit-content;
+    margin-left: 2em;
+}
+
+.mall img {
+    margin: 0 0.2em;
+    width: 45%;
+}
+
+.text-menu {
+    display: flex;      
+}
+
+.row1 {
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    grid-template-columns: repeat(3, 32%);
+    grid-template-areas:
+        "header header header"
+        "content-1 content-2 content-3"
+        "content-4 content-5 content-6"
+        "footer footer button";
+}
+
+.row1 .mall {
+    grid-area: content-6;
+}
+
+
+.row2,
+.row5 {
+    display: grid;
+    grid-template-rows: repeat(5, auto);
+    grid-template-columns: repeat(3, 32%);
+    grid-template-areas:
+        "header header header"
+        "header-second header-second header-second"
+        "content-1 content-2 content-3"
+        "content-4 content-5 content-6"
+        "footer footer button";
+}
+
+.row2 h3,
+.row5 h3 {
+    border-bottom: 2px solid rgb(238, 238, 238);
+    padding-bottom: 1em;
+    margin-bottom: 0;
+}
+
+.row3,
+.row4,
+.row6 {
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: repeat(3, 32%);
+    grid-template-areas:
+        "header-second header-second header-second"
+        "content-1 content-2 content-3"
+        "footer footer button";
+}
+
+/* footer */
+footer {
+    background-color: rgba(238, 238, 238, 0.3);
+    clear: left;
+}
+
+/* เป็นส่วนเนื้อหาบนสุดของ footer */
+.containner-footer .content-footer {
+    border-top: 1px solid #ececec;
+    display: flex;
+}
+
+.containner-footer .content-footer div {
+    margin: 10px 160px 20px 30px;
+}
+
+.containner-footer .content-footer span {
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+}
+
+.containner-footer ul li {
+    list-style: none;
+    color: gray;
+    font-size: 0.9em;
+    font-weight: 500;
+    line-height: 2.1em;
+}
+
+.containner-footer ul li:hover {
+    cursor: pointer;
+    color: black;
+}
+
+#main1 {
+    margin-right: 170px;
+}
+
+#main3 {
+    margin-top: 20px;
+    margin-right: 70px;
+    margin-left: 0;
+}
+
+/* เป็นส่วนของการเปลี่ยนภาษาอังกฤษ และ ภาษาไทย */
+.containner-footer .language {
+    font-size: 0.8em;
+    font-weight: 500;
+    color: gray;
+    display: flex;
+    padding-top: 20px;
+
+}
+
+.containner-footer .language img {
+    padding-right: 10px;
+}
+
+#thai {
+    margin-left: 20px;
+}
+
+/* เป็นส่วนของช่องทางการติดต่อ */
+.containner-footer .contract {
+    border-top: 1px solid #ececec;
+
+}
+
+.containner-footer .contract img {
+    position: relative;
+    left: 65%;
+    width: 2.5%;
+    margin: 10px 4px 5px;
+}
+
+#app-store,
+#google-play {
+    width: 7.5%;
+}
+
+/* เป็นส่วนเนื้อหาข้างล่างสุดของ footer */
+.containner-footer .under {
+    background-color: #5b5b5b;
+    color: rgba(255, 255, 255, 0.3);
+    border-top: 1px solid #5b5b5b;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+.containner-footer .under span {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.containner-footer .under #right span {
+    font-size: 1.2em;
+}
+
+.containner-footer .under p {
+    position: relative;
+    left: 10%;
+    padding: 10px 0 15px 13px;
+}
+
+.containner-footer .under div {
+    display: flex;
+}
+
+.containner-footer .under div#left {
+    margin-right: auto;
+}
+
+.containner-footer .under #left p:hover {
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+}
+
+
+.containner-footer .under div#right {
+    position: relative;
+    right: 7%;
+}
